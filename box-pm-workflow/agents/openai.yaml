@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品经理工作流"
+  short_description: "从一句话需求到 Penpot 交互 PRD 和验收，也能接手已确认的方案或原型"
+  default_prompt: "用 $box-pm-workflow 接手这个产品任务，沿用我已确认的决定，从当前阶段继续。"
